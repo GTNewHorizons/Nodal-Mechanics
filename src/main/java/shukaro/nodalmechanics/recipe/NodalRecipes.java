@@ -4,11 +4,10 @@ import java.util.ArrayList;
 
 import net.minecraft.item.ItemStack;
 import net.minecraft.nbt.NBTTagCompound;
-import net.minecraftforge.oredict.OreDictionary;
 
+import cpw.mods.fml.common.registry.GameRegistry;
 import fox.spiteful.forbidden.DarkAspects;
 import fox.spiteful.forbidden.items.ForbiddenItems;
-import ic2.core.Ic2Items;
 import shukaro.nodalmechanics.items.NodalItems;
 import thaumcraft.api.ItemApi;
 import thaumcraft.api.ThaumcraftApi;
@@ -26,7 +25,7 @@ public class NodalRecipes {
     public static InfusionRecipe sameNodeRecipe;
 
     public NodalRecipes() {
-        ItemStack lapotronCrystal = new ItemStack(Ic2Items.lapotronCrystal.getItem(), 1, OreDictionary.WILDCARD_VALUE);
+        ItemStack lapotronCrystal = new ItemStack(GameRegistry.findItem("gregtech", "gt.metaitem.01"), 1, 32541);
         ItemStack balancedShard = ItemApi.getItem("itemShard", 6);
         matrixRecipe = new InfusionRecipe(
                 "NODECATALYZATION",
