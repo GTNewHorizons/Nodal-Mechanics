@@ -5,8 +5,8 @@ import java.util.ArrayList;
 import net.minecraft.item.ItemStack;
 import net.minecraft.nbt.NBTTagCompound;
 
-import cpw.mods.fml.common.registry.GameRegistry;
 import cpw.mods.fml.common.Loader;
+import cpw.mods.fml.common.registry.GameRegistry;
 import fox.spiteful.forbidden.DarkAspects;
 import fox.spiteful.forbidden.items.ForbiddenItems;
 import shukaro.nodalmechanics.items.NodalItems;
@@ -29,10 +29,7 @@ public class NodalRecipes {
     @SuppressWarnings("unchecked")
     public static void initRecipes() {
         if (Loader.isModLoaded("dreamcraft")) {
-            ItemStack lapotronCrystal = new ItemStack(
-                    GameRegistry.findItem("gregtech", "gt.metaitem.01"),
-                    1,
-                    32541);
+            ItemStack lapotronCrystal = new ItemStack(GameRegistry.findItem("gregtech", "gt.metaitem.01"), 1, 32541);
             ItemStack balancedShard = ItemApi.getItem("itemShard", 6);
             InfusionRecipe recipe = new InfusionRecipe(
                     "NODECATALYZATION",
